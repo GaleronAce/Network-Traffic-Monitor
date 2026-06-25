@@ -13,3 +13,6 @@ A lightweight, local network traffic monitor and packet analysis tool developed 
 * `sniffer.py` - Main engine wrapper, interface socket stream binding, and signature parsing logic.
 * `dashboard.py` - Reads relational records and compiles the HTML executive reporting ledger interface.
 * `reset_db.py` - Administrative utility to purge tracking tables and sanitize the SQL database backend.
+
+## Dashboard Interface
+<img width="1244" height="600" alt="image" src="https://github.com/user-attachments/assets/610e36af-e142-443c-8fbb-8605cbc4a6ad" />
