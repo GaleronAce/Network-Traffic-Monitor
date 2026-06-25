@@ -1,0 +1,12 @@
+# Databases
+network_logs.db
+scan_history.db
+
+# Auto-generated reports
+network_report.html
+vulnerability_report.html
+*.pdf
+
+# Python cache files
+__pycache__/
+*.pyc
